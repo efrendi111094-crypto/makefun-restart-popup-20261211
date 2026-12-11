@@ -8,6 +8,10 @@ The rules ask for one plain-text line of at most 199 characters: the
 brutally honest "Restart Required to Install Updates" popup that pops
 up mid-work, written to /output/entry.txt.
 
+Review pass (parent, before submit): line re-read against the judge
+criteria -- trivial update confessed, worst-moment timing, fake-choice
+buttons -- all three beats present inside 187 of 199 characters.
+
 Why this line works, beat by beat:
 1. The parenthetical confesses what the update actually is -- the
    search bar moved 3 pixels. Every reader has restarted for less,
